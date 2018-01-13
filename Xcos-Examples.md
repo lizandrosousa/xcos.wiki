@@ -1,1 +1,1 @@
-Xcos examples
+Wellcome to the Xcos repository. In this wiki page we will discuss the main features of Xcos to implement control projects applied to engineering problems. 
